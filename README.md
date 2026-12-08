@@ -2,6 +2,14 @@
 
 An interactive Excel project created as part of my Data Analytics learning journey. This dashboard explores sales performance across product categories, brands, customers, and time.
 
+## Dashboard Preview
+
+![Bike Store Sales Dashboard](Bike_store_sales_dashboard.png)
+
+## Data Model Relationships
+
+![Data Model Relationships](Data_Model_Relationships.png)
+
 ## Dashboard Features
 
 - KPI cards for Total Sales, Quantity Sold, Customers, and Orders.
